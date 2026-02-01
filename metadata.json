@@ -1,0 +1,6 @@
+
+{
+  "name": "Chat with Docs",
+  "description": "A high-performance RAG application allowing users to upload documents and chat with them using Gemini 3 Flash. Features client-side chunking, retrieval, and a modern UI.",
+  "requestFramePermissions": []
+}
